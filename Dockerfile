@@ -1,4 +1,4 @@
-FROM rust:1.99-trixie AS builder
+FROM rust:1.100-trixie AS builder
 WORKDIR /work
 COPY Cargo.toml Cargo.lock ./
 # Compile the dependencies in their own layer so source changes do not rebuild them.
